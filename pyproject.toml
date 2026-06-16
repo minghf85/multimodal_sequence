@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multimodal-sequence"
+version = "0.1.0"
+description = "A lightweight package for managing multimodal sequences and converting datasets into LLM-friendly formats."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["requests"]
+authors = [{name = "OpenAI"}]
+license = "MIT"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["multimodal_sequence*"]
